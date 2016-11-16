@@ -2,7 +2,7 @@ Welcome to the CSCE240-Final-Project wiki!
 
 The source of this package contains an entry point and five classes:
 
-- Configuration
+- [[Configuration|Configuration]]
 - MyRandom
 - OnePct
 - OneVoter
