@@ -1,0 +1,1 @@
+This class emulates the basic functions of a single voter as it pertains to the voting process. This includes such important information as voter wait time, time arrived, and station number. 
