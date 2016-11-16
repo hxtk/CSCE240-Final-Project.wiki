@@ -14,4 +14,4 @@ The second input file is (as of start of assignment) hard coded into the `config
 
 ----------
 
-As of the start of this assignment, `Configuration` makes all of this data available to the other classes by using public variables.
+As of the start of this assignment, `Configuration` makes all of these data available to the other classes by using public variables.
