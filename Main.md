@@ -1,0 +1,3 @@
+This is the entry point for the program. It first ensures that the proper number of arguments were passed in when the program was executed. Next it opens the `output` and `log` streams. Next, a singleton instance of [[Configuration]] is created and instantiated from files detailed elsewhere in this guide.
+
+Finally, an instance of [[Simulation]] is initialized from a file describing [[Precincts|onepct]] and execution is passed to the simulation object. When the simulation is complete, execution returns here for "housekeeping" e.g., closing of streams, and exits cleanly.
