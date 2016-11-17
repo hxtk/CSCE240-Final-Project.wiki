@@ -6,6 +6,6 @@ The source of this package contains an entry point and five classes:
 - [[MyRandom]]
 - OnePct
 - [[OneVoter|onevoter]]
-- Simulation
+- [[Simulation]]
 
 A page will be created explaining each of these classes shortly.
