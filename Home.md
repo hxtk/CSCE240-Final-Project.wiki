@@ -4,7 +4,7 @@ The source of this package contains an entry point and five classes:
 
 - [[Configuration|Configuration]]
 - [[MyRandom]]
-- OnePct
+- [[OnePct]]
 - [[OneVoter|onevoter]]
 - [[Simulation]]
 
